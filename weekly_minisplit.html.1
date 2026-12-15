@@ -230,9 +230,9 @@ var wanstate = -1;
 var wansbstate = -1;
 var wanauxstate = -1;
 var _wlc_ssid = decodeURIComponent('8f3610e3c9feabed953a6');
-wanstate = 2;
-wansbstate = 0;
-wanauxstate = 1;
+wanstate = 4;
+wansbstate = 3;
+wanauxstate = 0;
 
 function is_logined() { return 0; }
 function login_ip_dec() { return '0'; }
@@ -252,7 +252,7 @@ if(tmo_support)
 var theUrl = "cellspot.router";
 else
 var theUrl = "router.asus.com";
-var casenum = '1';
+var casenum = '3';
 function initial(){
 var LoginIP = login_ip_str();
 var nowIP = login_ip_str_now();
